@@ -1,8 +1,8 @@
-# Best AI Chatbot for Roleplay (2026)
+# Best AI Chatbot for Roleplay (2027)
 
-Ranked list of the best AI chatbots for roleplay in 2026 covering tested story quality memory filters and price. Independent overview. Features and limits differ across tools.
+Ranked list of the best AI chatbots for roleplay in 2027 covering tested story quality memory filters and price. Independent overview. Features and limits differ across tools.
 
-[See rankings](https://chubby-gf.com/best2026)
+[See rankings](https://chubby-gf.com/best2027)
 
 ![Best AI Chatbot for Roleplay](./best_banner.jpg)
 
@@ -28,7 +28,7 @@ Conversation depth varies widely. Some tools excel at short focused exchanges. O
 | Character options | Limited | Expanded |
 
 <p align="center">
-  <a href="https://chubby-gf.com/best2026"><img src="./best_open.jpg" width="210" alt="Browse"></a>
+  <a href="https://chubby-gf.com/best2027"><img src="./best_open.jpg" width="210" alt="Browse"></a>
 </p>
 
 ---
@@ -71,15 +71,15 @@ Users seeking ongoing character conversations with memory and optional media com
 Browser access means the tools work on desktop and phone. Some users add the site to their home screen for easier return access. Dedicated apps exist for a few platforms but many strong tools remain browser based.
 
 <p align="center">
-  <a href="https://chubby-gf.com/best2026"><img src="./best_plans.jpg" width="210" alt="Plans"></a>
+  <a href="https://chubby-gf.com/best2027"><img src="./best_plans.jpg" width="210" alt="Plans"></a>
 </p>
 
 ---
 
-best ai chatbot for roleplay · 2026 · story quality · memory · filters · price · ranked list
+best ai chatbot for roleplay · 2027 · story quality · memory · filters · price · ranked list
 
 <p align="center">
-  <a href="https://chubby-gf.com/best2026">Explore current tools</a>
+  <a href="https://chubby-gf.com/best2027">Explore current tools</a>
 </p>
 
 Independent overview. Features and pricing change. Check the live site.
